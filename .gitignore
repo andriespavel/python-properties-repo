@@ -1,0 +1,4 @@
+.idea/
+.*pycod
+.__pycache__
+.venv/
